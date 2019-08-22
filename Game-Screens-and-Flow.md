@@ -9,6 +9,7 @@
 ## In-Game
 
 ## High-Score Screen 
+<a href="https://ibb.co/6Rys5Lb"><img src="https://i.ibb.co/GvdPjNk/High-Score.png" alt="High-Score" border="0"></a>
 
 ## Closing Credits
 <a href="https://ibb.co/9q5RMHB"><img src="https://i.ibb.co/NLBw42f/Battleship-Credits.jpg" alt="Battleship-Credits" border="0"></a>
