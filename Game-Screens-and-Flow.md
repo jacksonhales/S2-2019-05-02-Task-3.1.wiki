@@ -1,11 +1,11 @@
 # Game Screens
 
 ## Splash Screen
-<a href="https://ibb.co/K2d6JbR"><img src="https://i.ibb.co/F526FmN/Battleship-Main-Menu.jpg" alt="Battleship-Main-Menu" border="0"></a>
+<a href="https://ibb.co/0fdQ5y2"><img src="https://i.ibb.co/SK9JSwy/Battleship-Splash-Screen.jpg" alt="Battleship-Splash-Screen" border="0"></a>
 ## Main Menu
-![Main Menu](https://ibb.co/K2d6JbR)
+<a href="https://ibb.co/K2d6JbR"><img src="https://i.ibb.co/F526FmN/Battleship-Main-Menu.jpg" alt="Battleship-Main-Menu" border="0"></a>
 ## Options
-![Options](https://ibb.co/QdB9sV6)
+<a href="https://ibb.co/QdB9sV6"><img src="https://i.ibb.co/M6TnqHR/Battleship-Options.jpg" alt="Battleship-Options" border="0"></a>
 ## In-Game
 
 ## High-Score Screen 
