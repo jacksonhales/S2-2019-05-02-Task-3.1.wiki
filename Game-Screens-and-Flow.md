@@ -1,7 +1,7 @@
 # Game Screens
 
 ## Splash Screen
-![Splash Screen](https://ibb.co/0fdQ5y2)
+<a href="https://ibb.co/K2d6JbR"><img src="https://i.ibb.co/F526FmN/Battleship-Main-Menu.jpg" alt="Battleship-Main-Menu" border="0"></a>
 ## Main Menu
 ![Main Menu](https://ibb.co/K2d6JbR)
 ## Options
