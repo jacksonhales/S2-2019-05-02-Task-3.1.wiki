@@ -8,7 +8,10 @@
 * Field.png
 * Splash.png
 * MenuBack.png
-* Button.png
+* ButtonPlay.png
+* ButtonExit.png
+* ButtonOptions.png
+* ButtonBack.png
 * Cursor.png
 
 ### Audio
