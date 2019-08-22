@@ -7,7 +7,7 @@
 ## Options
 <a href="https://ibb.co/QdB9sV6"><img src="https://i.ibb.co/M6TnqHR/Battleship-Options.jpg" alt="Battleship-Options" border="0"></a>
 ## In-Game
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/SDTwzQY/In-game.png" alt="In-game" border="0"></a>
+<a href="https://ibb.co/NSxt3vG"><img src="https://i.ibb.co/Kw6bGP8/ingame.png" alt="ingame" border="0"></a>
 
 ## High-Score Screen 
 <a href="https://ibb.co/6Rys5Lb"><img src="https://i.ibb.co/GvdPjNk/High-Score.png" alt="High-Score" border="0"></a>
