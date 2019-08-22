@@ -9,3 +9,5 @@
 | Alexander Morris | 102146168 | 102146168@student.swin.edu.au |
 | Mariah Serrano | 102119458 | 102119458@student.swin.edu.au |
 
+## Game overview
+Battleship Game is a turn-based guessing game for two players. Each player controls a nations navy fleet of four ships that are engaged in battle in the North Pacific Ocean. The two warring nations must fire upon each other until only one fleet still stands, surrender is not an option! The game features full 3D graphics and lifelike war/ocean sounds, ensuring a realistic naval battle experience. The game will be playable on Apple iPad.
