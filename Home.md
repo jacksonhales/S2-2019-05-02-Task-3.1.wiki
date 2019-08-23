@@ -5,7 +5,7 @@
 | Name  | Role | Email |
 | ------------- | ------------- | ------------- |
 | Jackson Hales | Team Leader, 'Home' & 'Game screens & flow' Writer, Asset Creator | 101581263@student.swin.edu.au |
-| Tom Polites | Yeet | 6594301@student.swin.edu.au |
+| Tom Polites | Editor | 6594301@student.swin.edu.au |
 | Alexander Morris | 'Gameplay' & 'Assets' Writer | 102146168@student.swin.edu.au |
 | Maria Serrano | 'Game screens & flow' & 'User Interface' Writer, Asset Creator | 102119458@student.swin.edu.au |
 
