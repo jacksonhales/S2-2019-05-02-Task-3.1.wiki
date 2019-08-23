@@ -9,7 +9,7 @@ The splash screen consist of the Battleship logo notifying users that the game i
 The main menu is the starting point of the Battleship game. Our main menu consists of "new game", "options", "exit", and "help" buttons. Each button, when clicked by a user will be redirected to another screen.
 
 * "New game" button will start the game and jump to the In-Game screen 
-* "Options" button will jump to the Option screen which shows allows the user to control their gaming setup
+* "Options" button will jump to the Option screen which allows the user to control their gaming setup
 * "Exit" button exits the game and closes the GUI window
 * "Help" button shows the game rules and controls
  
