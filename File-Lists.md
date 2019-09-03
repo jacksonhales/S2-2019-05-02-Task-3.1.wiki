@@ -1,3 +1,4 @@
+# Src folder
 ## DeploymentController
 The DeploymentController controls the players actions during the deployment phase.
 This code file contains:
@@ -155,4 +156,22 @@ Enumerations of:
 * Miss
 * Ship
 * Hit
+
+_______________________________________________________________________________________________
+
+# Resources folder
+
+## animations
+
+## bundles
+
+## fonts
+
+## images
+
+## panels
+
+## sounds
+
+
 
