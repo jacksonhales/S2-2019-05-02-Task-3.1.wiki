@@ -2,6 +2,4 @@
 
 ## External
 
-## Internal
-
-## In-Line  
+## In-Line
