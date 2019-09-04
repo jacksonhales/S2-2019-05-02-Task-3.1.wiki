@@ -38,13 +38,13 @@ out.log
 The following issues tend to occur somewhat commonly in the .vb documents found within the /src directory:
 * Lack of comments for large portions of code.
 * 2-3 line comments covering code blocks larger than 50 lines.
-* Comments size is inconsistant, being as large as the code they cover or barely a fraction of it.
+* Comments size is inconsistent, being as large as the code they cover or barely a fraction of it.
 * Executable lines commented out for unknown reasons.
-* Inconsistant comment style.
+* Inconsistent comment style.
 
 ### Other notes
 
-The files in /src/Model were largly fine to an almost uncanny extent. I only found issue with small snippets I though should *maybe* have a few extra comments along with a dry patch in /src/Model/SeaGrid.vb.
+The files in /src/Model were largely fine to an almost uncanny extent. I only found issue with small snippets I though should *maybe* have a few extra comments along with a dry patch in /src/Model/SeaGrid.vb.
 
 ### /src/DeploymentController.vb
 
@@ -70,7 +70,7 @@ The files in /src/Model were largly fine to an almost uncanny extent. I only fou
 
 ### /src/GameResources.vb
 
-* Heavy sufferer of inconsistancy.
+* Heavy sufferer of inconsistency.
 
 ### /src/GameState.vb
 
@@ -88,7 +88,7 @@ The files in /src/Model were largly fine to an almost uncanny extent. I only fou
 
 ### /src/UtilityFunctions.vb
 
-* Inconsistant.
+* Inconsistent.
 * Lower half of file contains multiple new subroutines with no comments
 
 ## Recommendations 
@@ -101,5 +101,5 @@ The files in /src/Model were largly fine to an almost uncanny extent. I only fou
 
 ### For keeping
 
-* The idea of having a summary, remark, parameter and return cleary marked in comments.
+* The idea of having a summary, remark, parameter and return clearly marked in comments.
 * Certain comments or entire files are fine as is for the moment.
