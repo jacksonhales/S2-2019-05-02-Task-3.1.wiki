@@ -3,6 +3,7 @@
 [http://converter.telerik.com/](http://converter.telerik.com/)
 
 Telerik convertor is a simple web-based conversion tool, allowing you to place VB.NET code in one textbox and convert to C# with the click of a button (and vice/versa).
+
 **Features:**
 -	Simple text snippet conversion
 
@@ -10,6 +11,7 @@ Telerik convertor is a simple web-based conversion tool, allowing you to place V
 [https://vbconversions.com/](https://vbconversions.com/)
 
 VBConversions is a desktop program that allows you to import files and convert them. The free version allows up to 2000 lines to be converted.
+
 **Features:**
 -	All the latest features are supported
 -	Convert all project types and VB versions
