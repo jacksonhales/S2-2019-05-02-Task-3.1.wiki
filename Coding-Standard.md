@@ -23,4 +23,25 @@ Example:
 
 ## Commenting
 
-Summary followed by inline.
+Summary followed by inline following XML format.
+
+Example:
+
+    <sum>....</sum>
+    ....
+    //....
+
+
+## Overall Example
+
+    <sum>Writes 1-59 to console</sum>
+    <rem>No remarks</rem>
+    public void Counter() {
+        int i = 0;
+        do {
+            Console.WriteLine(i);
+            i = i + 1;
+            // increment i
+        } while(i < 60);
+    }
+
