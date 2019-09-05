@@ -68,7 +68,7 @@ The menu controller handles the drawing and user interactions from the menus in 
 
 ## UtilityFunctions
 This includes a number of utility methods for drawing and interacting with the Mouse
-Aloows user to determine the following:
+Allows user to determine the following:
 * if the mouse is in a given rectangle
 * draw a field using the grid and only specified player ships
 * draw the player's grid and ships
@@ -162,16 +162,24 @@ ________________________________________________________________________________
 # Resources folder
 
 ## animations
+Folder containing splash and startup animations
+### startup.txt
+This animation file contains the SwinGame splash screen animation. 
 
+### splash.txt
+the splash and explosion animation 
 ## bundles
+bundles folder contains FileDialog and splash text file
 
 ## fonts
+folder containing text fonts used in the battleship game
 
 ## images
-
+Folder containing images and graphics used in the game
 ## panels
+This folder contains a FileDialog.txt file
 
 ## sounds
-
+folder containing sound effects for the battleship game
 
 
