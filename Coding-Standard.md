@@ -9,6 +9,17 @@
 * Capital for method/function names.
 * Camel case for variable names.
 * Single character names for temp variables only.
+* Indent of 4 spaces
+
+Example:
+
+int Main() {
+    int i = 0;
+    do {
+        Console.WriteLine(i);
+        i = i + 1;;
+    } while(i < 60);
+}
 
 ## Commenting
 
