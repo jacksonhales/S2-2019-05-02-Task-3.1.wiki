@@ -13,13 +13,13 @@
 
 Example:
 
-int Main() {
-    int i = 0;
-    do {
-        Console.WriteLine(i);
-        i = i + 1;;
-    } while(i < 60);
-}
+    int Main() {
+        int i = 0;
+        do {
+            Console.WriteLine(i);
+            i = i + 1;;
+        } while(i < 60);
+    }
 
 ## Commenting
 
