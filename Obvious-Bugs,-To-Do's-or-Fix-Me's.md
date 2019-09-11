@@ -1,10 +1,22 @@
 # Bugs/To-Do's/Fix-Me's listing
 * Game set up - All AI difficulty options set the AI to hard
+
+All choices set difficulty to hard in code, no way to choose medium or easy.
+
 * Game set up - Ships are placed three grid positions down from where the cursor is
 * Game set up - Play button does not work in most cases
+
+Incorrectly displays error about one of the ships being in an invalid grid.
+
 * Game set up - Orientation buttons do not work in some cases
+
+Specifically, buttons exist but both have the same function. Both cause a horizontal orientation and the first will appear highlighted regardless of which is pressed, using the arrow keys does alleviates this issue.
 
 * Game finish - Name selection field does not display correctly with three characters
 
+Field is small enough that the third letter pushes the other two back, only two characters can be seen at a time.
+
 * Game general - FPS display does not work
+
+Goes off screen and does not change beyond startup.
 
