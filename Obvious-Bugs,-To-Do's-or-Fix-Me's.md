@@ -4,6 +4,9 @@
 All choices set difficulty to hard in code, no way to choose medium or easy.
 
 * Game set up - Ships are placed three grid positions down from where the cursor is
+
+Also takes in this input even if the cursor is not on the grid (eg when pressing one of the orientation buttons).
+
 * Game set up - Play button does not work in most cases
 
 Incorrectly displays error about one of the ships being in an invalid grid.
