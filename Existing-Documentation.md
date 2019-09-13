@@ -95,7 +95,7 @@ The files in /src/Model were largely fine to an almost uncanny extent. I only fo
 
 ### For changing
 
-* XML styling should be stripped in favour of a less jarring convention.
+* XML styling should be modified in favour of a less jarring convention.
 * Inline comments should be inserted to aid in understanding.
 * Format will need to be changed as C# doesn't accept ''' as a comment.
 
