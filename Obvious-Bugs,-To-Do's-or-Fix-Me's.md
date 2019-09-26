@@ -3,7 +3,7 @@
 
 All choices set difficulty to hard in code, no way to choose medium or easy.
 
-* Game set up - Ships are placed three grid positions down from where the cursor is
+* Game set up - Ships are placed three grid positions down from where the cursor is # FIXED 24/09/2019
 
 Also takes in this input even if the cursor is not on the grid (eg when pressing one of the orientation buttons).
 
@@ -11,7 +11,7 @@ Also takes in this input even if the cursor is not on the grid (eg when pressing
 
 Incorrectly displays error about one of the ships being in an invalid grid.
 
-* Game set up - Orientation buttons do not work in some cases
+* Game set up - Orientation buttons do not work in some cases # FIXED 24/09/2019
 
 Specifically, buttons exist but both have the same function. Both cause a horizontal orientation and the first will appear highlighted regardless of which is pressed, using the arrow keys does alleviates this issue.
 
