@@ -3,6 +3,8 @@
 
 All choices set difficulty to hard in code, no way to choose medium or easy.
 
+Fixed - Created modified version of AIMediumPlayer to act as easy AI, AI setting choice no longer defaults to hard.
+
 * Game set up - Ships are placed three grid positions down from where the cursor is # FIXED 24/09/2019
 
 Also takes in this input even if the cursor is not on the grid (eg when pressing one of the orientation buttons).
