@@ -1,5 +1,5 @@
 # Bugs/To-Do's/Fix-Me's listing
-* Game set up - All AI difficulty options set the AI to hard
+* Game set up - All AI difficulty options set the AI to hard # FIXED 26/09/19
 
 All choices set difficulty to hard in code, no way to choose medium or easy.
 
@@ -8,6 +8,8 @@ Fixed - Created modified version of AIMediumPlayer to act as easy AI, AI setting
 * Game set up - Ships are placed three grid positions down from where the cursor is # FIXED 24/09/2019
 
 Also takes in this input even if the cursor is not on the grid (eg when pressing one of the orientation buttons).
+
+Fixed - Now correctly places ships where player clicks
 
 * Game set up - Play button does not work in most cases
 
@@ -24,3 +26,5 @@ Field is small enough that the third letter pushes the other two back, only two 
 * Game general - FPS display does not work
 
 Goes off screen and does not change beyond startup.
+
+Fixed - Conversion seems to have fixed this
