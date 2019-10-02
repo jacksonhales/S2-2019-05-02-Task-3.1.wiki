@@ -81,6 +81,9 @@ AIHardPlayer is a type of player. This AI will know directions of ships when it 
 ## AIMediumPlayer
 The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
 
+## AIEasyPlayer
+The AIEasyPlayer is a type of AIPlayer that fires randomly with no enhanced targeting.
+
 ## AIOptions
 The different AI levels.
 Enumeration of:
