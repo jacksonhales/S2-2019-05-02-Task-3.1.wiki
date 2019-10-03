@@ -1,1 +1,0 @@
-# Extensions, Ideas and New Features
