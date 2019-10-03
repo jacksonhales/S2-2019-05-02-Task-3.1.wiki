@@ -19,6 +19,8 @@ Incorrectly displays error about one of the ships being in an invalid grid.
 
 Specifically, buttons exist but both have the same function. Both cause a horizontal orientation and the first will appear highlighted regardless of which is pressed, using the arrow keys does alleviates this issue.
 
+Fixed - Buttons now correctly function, combined with the incorrect ship positioning fix this also stops ships being moved when clicking outside the tiles to change orientation.
+
 * Game finish - Name selection field does not display correctly with three characters
 
 Field is small enough that the third letter pushes the other two back, only two characters can be seen at a time.
