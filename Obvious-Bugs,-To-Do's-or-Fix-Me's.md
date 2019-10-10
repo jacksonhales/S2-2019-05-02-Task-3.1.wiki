@@ -23,7 +23,7 @@ Fixed - Buttons now correctly function, combined with the incorrect ship positio
 
 * Game finish - Name selection field does not display correctly with three characters
 
-Field is small enough that the third letter pushes the other two back, only two characters can be seen at a time.
+Field is small enough that the third letter pushes the other two back, only two characters can be seen at a time. However, name input is still (3)
 
 * Game general - FPS display does not work
 
